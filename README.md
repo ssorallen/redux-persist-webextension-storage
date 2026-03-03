@@ -74,9 +74,9 @@ chrome.storage.local.get([`persist:${key}`], (items) => {
 
 Further discussion: [Accessing storage from content_scripts directly (plain JS) #2][5]
 
-[0]: https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API/storage
+[0]: https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/storage
 [1]: https://github.com/rt2zz/redux-persist
 [2]: https://www.npmjs.com/package/redux-persist-webextension-storage
-[3]: https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API/storage/local
-[4]: https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API/storage/sync
+[3]: https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/storage/local
+[4]: https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/storage/sync
 [5]: https://github.com/ssorallen/redux-persist-webextension-storage/issues/2
