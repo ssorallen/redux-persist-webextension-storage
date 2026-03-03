@@ -1,13 +1,6 @@
 {
   "presets": [
-    [
-      "env",
-      {
-        "targets": {
-          "browsers": ["last 2 versions"]
-        }
-      }
-    ],
-    "flow"
+    ["@babel/preset-env", { "targets": { "node": "current" } }],
+    "@babel/preset-flow"
   ]
 }
